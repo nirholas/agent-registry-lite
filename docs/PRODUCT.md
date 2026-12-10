@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Create portable agent discovery records without a heavyweight governance registry.
+Turn `key: value` lines describing an AI agent (name, endpoint, capabilities) into a hashed JSON discovery record and show how it sizes against the 4,096-byte Solana transaction v1 limit. It is not a registry and publishes nothing.
 
 ## User flow
 
